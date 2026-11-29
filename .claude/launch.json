@@ -1,0 +1,29 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "dev",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": [
+        "dev"
+      ],
+      "port": 3000
+    },
+    {
+      "name": "remote",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "scripts/serve-remote.mjs"
+      ],
+      "port": 3001
+    },
+    {
+      "name": "preview",
+      "runtimeExecutable": "C:\\Program Files\\Git\\bin\\sh.exe",
+      "runtimeArgs": [
+        "manual/preview.sh"
+      ],
+      "port": 3210
+    }
+  ]
+}
